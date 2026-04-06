@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Build.targets" />
+    <File Path="Directory.Packages.props" />
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+    <File Path="README.NUGET.md" />
+    <File Path="CHANGELOG.md" />
+    <File Path="mokadocs.yaml" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SharpMeter.Core/SharpMeter.Core.csproj" />
+    <Project Path="src/SharpMeter.Transport/SharpMeter.Transport.csproj" />
+    <Project Path="src/SharpMeter.Client/SharpMeter.Client.csproj" />
+    <Project Path="src/SharpMeter.Emulator/SharpMeter.Emulator.csproj" />
+    <Project Path="src/SharpMeter.Dlms/SharpMeter.Dlms.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SharpMeter.Tests/SharpMeter.Tests.csproj" />
+  </Folder>
+</Solution>

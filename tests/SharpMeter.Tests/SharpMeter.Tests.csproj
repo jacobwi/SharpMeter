@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <UseAppHost>true</UseAppHost>
+    <NoWarn>$(NoWarn);CA1707;CA1001;CA1034;CA1515;CA1307;CA1062;CA2215</NoWarn>
+    <GenerateTestingPlatformEntryPoint>false</GenerateTestingPlatformEntryPoint>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SharpMeter.Core\SharpMeter.Core.csproj" />
+    <ProjectReference Include="..\..\src\SharpMeter.Transport\SharpMeter.Transport.csproj" />
+    <ProjectReference Include="..\..\src\SharpMeter.Client\SharpMeter.Client.csproj" />
+    <ProjectReference Include="..\..\src\SharpMeter.Emulator\SharpMeter.Emulator.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+</Project>

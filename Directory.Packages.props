@@ -1,0 +1,18 @@
+<Project>
+	<PropertyGroup>
+		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+	</PropertyGroup>
+
+	<ItemGroup Label="Transport">
+		<PackageVersion Include="System.IO.Pipelines" Version="10.0.5" />
+		<PackageVersion Include="System.IO.Ports" Version="10.0.5" />
+	</ItemGroup>
+
+	<ItemGroup Label="Logging">
+		<PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.5" />
+	</ItemGroup>
+
+	<ItemGroup Label="Testing">
+		<PackageVersion Include="xunit.v3" Version="3.2.2" />
+	</ItemGroup>
+</Project>

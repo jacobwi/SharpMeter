@@ -1,0 +1,87 @@
+site:
+  title: SharpMeter
+  description: Modern .NET library for ANSI C12.18/C12.19 PSEM and DLMS/COSEM smart meter communication
+  logo: icon.png
+  favicon: icon.png
+  copyright: "© 2026 SharpMeter Contributors"
+
+content:
+  docs: ./docs
+  projects:
+    - label: Core
+      path: ./src/SharpMeter.Core/SharpMeter.Core.csproj
+    - label: Transport
+      path: ./src/SharpMeter.Transport/SharpMeter.Transport.csproj
+    - label: Client (PSEM)
+      path: ./src/SharpMeter.Client/SharpMeter.Client.csproj
+    - label: DLMS/COSEM
+      path: ./src/SharpMeter.Dlms/SharpMeter.Dlms.csproj
+    - label: Emulator
+      path: ./src/SharpMeter.Emulator/SharpMeter.Emulator.csproj
+
+theme:
+  name: default
+  options:
+    primaryColor: "#0ea5e9"
+    codeTheme: catppuccin-mocha
+    codeStyle: mac
+    showEditLink: false
+    showLastUpdated: true
+    socialLinks:
+      - icon: github
+        url: https://github.com/jacobwi/SharpMeter
+
+features:
+  search:
+    enabled: true
+    provider: pagefind
+
+plugins:
+  - name: mokadocs-repl
+
+nav:
+  - label: Guide
+    icon: book-open
+    expanded: true
+    children:
+      - label: Getting Started
+        path: "/guide/getting-started"
+        icon: rocket
+      - label: PSEM Protocol
+        path: "/guide/psem-protocol"
+        icon: zap
+      - label: Reading & Parsing Tables
+        path: "/guide/reading-tables"
+        icon: database
+      - label: DLMS/COSEM
+        path: "/guide/dlms-cosem"
+        icon: globe
+      - label: Transport Layer
+        path: "/guide/transport"
+        icon: layers
+      - label: Meter Emulator
+        path: "/guide/emulator"
+        icon: cpu
+      - label: Emulator Customization
+        path: "/guide/emulator-advanced"
+        icon: wrench
+      - label: Error Handling
+        path: "/guide/error-handling"
+        icon: shield
+      - label: Binary Serialization
+        path: "/guide/serialization"
+        icon: hash
+      - label: Configuration
+        path: "/guide/configuration"
+        icon: settings
+
+  - label: API Reference
+    path: "/api"
+    icon: code
+    autoGenerate: true
+
+build:
+  output: _site
+  clean: true
+  sitemap: true
+  robots: true

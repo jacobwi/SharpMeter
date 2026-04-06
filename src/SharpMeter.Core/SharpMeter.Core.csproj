@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Core protocol types, enums, CRC, and models for ANSI C12.18/C12.19 PSEM communication.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+</Project>
