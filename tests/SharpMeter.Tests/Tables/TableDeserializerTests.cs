@@ -1,4 +1,5 @@
 using SharpMeter.Core;
+using SharpMeter.Core.Protocol;
 using SharpMeter.Core.Tables;
 using SharpMeter.Core.Tables.Attributes;
 using Xunit;

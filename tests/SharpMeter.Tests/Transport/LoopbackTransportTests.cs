@@ -1,5 +1,6 @@
 using Microsoft.Extensions.Logging.Abstractions;
 using SharpMeter.Core;
+using SharpMeter.Core.Protocol;
 using SharpMeter.Transport;
 using Xunit;
 
